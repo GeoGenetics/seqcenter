@@ -240,7 +240,7 @@ assert not (config.get("lanes") and config["demux"]), (
 )
 
 
-sampleID_regex = r"LV\d{10}-(LV\d{10}-)?(LV\d{10}|(Lib|Exr)[PN]TC\d{8})-(LV\d{10}|(Lib|Exr)[PN]TC|CGG3-000535|proxy\d{11})"
+sampleID_regex = r"LV\d{10}-(LV\d{10}-)?(LV\d{10}|(Lib|Exr)[PN]TC\d{8})-(LV\d{10}|CGG[23]\d{6}|(Smpl|Lib|Exr)NTC|proxy\d{11})"
 if caeg_data:
     # Validate samples names
     r = re.compile(sampleID_regex)
